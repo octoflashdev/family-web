@@ -37,8 +37,10 @@ python3 -m http.server 8000
 
 ## Custom domain (Porkbun DNS)
 
-The domain is registered at Porkbun. Add these DNS records, then click
-**Save** and wait for propagation (usually minutes, up to an hour):
+The domain is registered at Porkbun. A new Porkbun domain usually starts with
+parking A records (`207.207.210.107`, `207.207.210.229` and similar); delete
+those first. Then add these records, click **Save**, and wait for propagation
+(usually minutes, up to an hour):
 
 | Type | Host | Answer |
 |---|---|---|
