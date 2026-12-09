@@ -1,8 +1,11 @@
 # Wake Up Your Friend, website
 
-Static landing page for **Wake Up Your Friend**, the family battery and offline
-monitor for Android (app source at `../family_project`, not open source). No build
-step, plain HTML/CSS/JS, deployed to GitHub Pages.
+Static landing page for **Wake Up Your Friend**, the app that rings through
+silent mode and Do Not Disturb (app source at `../family_project`, not open
+source). The core story: kids silence their phone for school and forget to
+switch it back, so a parent cannot reach them; one ring gets through. Ring
+groups, ring status, sharing signals and quiet hours support that story.
+No build step, plain HTML/CSS/JS, deployed to GitHub Pages.
 
 - Live site: **https://www.wakeup-your-friend.club/**
 - Google Play: https://play.google.com/store/apps/details?id=com.diondev.battmonhub
@@ -17,7 +20,7 @@ python3 -m http.server 8000
 
 ## Structure
 
-- `index.html`, hero, how it works, features, roles, use cases, pricing, privacy, FAQ, footer
+- `index.html`, hero with the school story and a ring-group preview, the forgotten-switch steps, how it works, four features, pricing, privacy, short FAQ, footer
 - `privacy.html`, site privacy note plus a summary of the app's data practices, linking the authoritative Google Sites policy
 - `404.html`, not-found page (absolute paths, works from any URL depth)
 - `css/style.css`, dark sunrise design tokens and layout
@@ -74,6 +77,10 @@ dig +short www.wakeup-your-friend.club CNAME
 ## Copy rules
 
 - No em dashes anywhere in site copy or code comments.
+- Ring behavior comes from `../family_project/docs/ring_groups.md` and
+  `remote_ring_architecture.md`. Do not invent capabilities: for example, the ring
+  uses the alarm stream, stops after 30 seconds, and the sender can cancel within 60.
 - Prices come from `../family_project/docs/billing.md`; update them here when billing changes.
+- Rings require Premium. Guests join ring groups free and are ring-only.
 - The app is named "Remote Device Monitor" on Google Play. This site presents it as
   "Wake Up Your Friend" per the domain brand, while the store link keeps the real app id.

@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="dark">
 <title>Privacy : Wake Up Your Friend</title>
-<meta name="description" content="How Wake Up Your Friend handles data. This website sets no cookies and runs no analytics. The app collects only what is needed to report battery and connection status.">
+<meta name="description" content="How Wake Up Your Friend handles data. This website sets no cookies and runs no analytics. The app collects only what is needed for ring groups and, for monitored phones, battery and connection status.">
 <link rel="canonical" href="https://www.wakeup-your-friend.club/privacy.html">
 <meta name="robots" content="index,follow">
 <link rel="icon" href="assets/favicon.ico" sizes="48x48 32x32 16x16">
@@ -37,7 +37,7 @@
   <div class="policy-body">
     <p class="eyebrow">Privacy</p>
     <h1>Privacy at Wake Up Your Friend</h1>
-    <p class="lead">Short version: this website has no cookies, no analytics and no third-party requests. The app collects only what it needs to show battery and connection status to the person you invited.</p>
+    <p class="lead">Short version: this website has no cookies, no analytics and no third-party requests. Joining a ring group is a visible, consenting choice, guests are ring-only, and monitored members choose which signals the circle can see.</p>
     <p class="footer-note">Last updated: 9 December 2026.</p>
 
     <h2>This website</h2>
@@ -54,16 +54,17 @@
     <p>The summary below is here to save you a click. If the two ever disagree, the full policy on Google Sites is the one that applies.</p>
 
     <h2>What the app collects</h2>
-    <p><strong>Always, to deliver the service:</strong></p>
+    <p><strong>If you join a ring group as a guest:</strong> the display name you choose, your app user ID, push token, platform, quiet-hours settings, group membership and a ring log (who rang whom, when, and the result). Guests are ring-only: they do not report battery, charging, location, phone number, device information, contacts, messages or app usage, and they can leave at any time.</p>
+    <p><strong>For a monitored phone:</strong></p>
     <ul>
       <li>Battery level, charging state and last-updated time.</li>
       <li>A per-install random identifier joined to your app authentication ID. No IMEI, IMSI, serial number or MAC address is read.</li>
-      <li>A push notification token (Firebase Cloud Messaging) so alerts can be delivered.</li>
+      <li>A push notification token (Firebase Cloud Messaging) so alerts and rings can be delivered.</li>
       <li>Device manufacturer and model, so the monitor can tell devices apart.</li>
       <li>App version, last sync time and a few internal flags needed for the app to work.</li>
+      <li>The sharing signals you enable per group: battery is on by default; silent/DND and recent activity are off until you turn them on.</li>
     </ul>
-    <p><strong>Only if you choose Google sign-in:</strong> your Google display name, email and profile photo are used for your in-app profile. They are not copied into the family database or shown to the monitor.</p>
-    <p><strong>Only if you join a ring group as a guest:</strong> the display name you choose, your app user ID, push token, platform, quiet-hours settings, group membership and a ring log (who rang whom and when). Guests do not report battery, location, phone number, contacts or app usage.</p>
+    <p><strong>Only if you choose Google sign-in:</strong> your Google display name, email and profile photo are used for your in-app profile. They are not copied into the family database or shown to the group.</p>
 
     <h2>What the app does not collect</h2>
     <ul>
@@ -74,18 +75,30 @@
     <p>Location-based features are not part of the app today. If they arrive, they will be opt-in and explained before they are enabled.</p>
 
     <h2>Who can see your data</h2>
-    <p>Battery and device records live in the private family space (tenant) created by the monitor. The monitor who invited you is the data controller for those records. Exel d.o.o. operates the technical infrastructure as data processor, and Google LLC operates Firebase, the backend, as a sub-processor. Data is not sold or shared for advertising.</p>
+    <p>Inside a ring group, other members see the display name you chose, your role, and only the signals you share with that group. Ring events, including who rang and the result, are visible to the group. Sponsors and admins manage membership; a sponsor can remove members or dissolve the group.</p>
+    <p>Battery and device records for monitored phones live in the private family space (tenant) created by the monitor. The monitor who invited you is the data controller for those records. Exel d.o.o. operates the technical infrastructure as data processor, and Google LLC operates Firebase, the backend, as a sub-processor. Data is not sold or shared for advertising.</p>
+
+    <h2>Retention</h2>
+    <ul>
+      <li>Ring events, presence and audit records are pruned after 90 days.</li>
+      <li>Ring inbox entries are pruned after 15 minutes.</li>
+      <li>Invite codes expire after 7 days.</li>
+      <li>Leaving a group, removal, dissolution, tenant deletion and account deletion remove the membership and recovery index immediately.</li>
+    </ul>
 
     <h2>Your choices</h2>
     <ul>
-      <li><strong>Stop sharing:</strong> a watched phone can stop reporting at any time from inside the app.</li>
+      <li><strong>Choose what you share:</strong> per group, silent/DND and recent activity are off by default. Battery sharing for monitored members can be switched off, except for kids in a family group.</li>
+      <li><strong>Set quiet hours:</strong> a ring during your quiet hours returns Quiet instead of playing.</li>
+      <li><strong>Leave a ring group:</strong> guests and members can leave at any time.</li>
+      <li><strong>Stop sharing:</strong> a watched phone can stop reporting battery at any time from inside the app.</li>
       <li><strong>Delete your data:</strong> the app includes account and data deletion in its settings. See the full policy for the exact steps and timing.</li>
-      <li><strong>Export:</strong> a data export is available for GDPR purposes.</li>
+      <li><strong>Export:</strong> a data export is available for GDPR purposes, including your ring footprint.</li>
       <li><strong>Uninstall:</strong> removing the app stops local collection immediately. Server records are removed through the in-app deletion flow.</li>
     </ul>
 
     <h2>Children</h2>
-    <p>The app is intended to be set up by an adult. A child's phone may be monitored only by a parent or guardian who is authorised to do so, and the watched phone shows a visible notification while it shares.</p>
+    <p>Joining a ring group asks you to confirm you are 13 or older (16 in the EU/EEA). A child's phone may be monitored, or added to a family ring group, only by a parent or guardian who is authorised to do so. Kids in a family group share all three signals, and the watched phone shows a visible notification while it shares.</p>
 
     <h2>Contact</h2>
     <p>Questions about privacy? Use the support email on the <a href="index.html#contact">main page</a> (click "Show support email" in the footer).</p>
@@ -99,7 +112,7 @@
         <img src="assets/icon.png" alt="" class="brand-icon" width="30" height="30">
         <span>Wake Up Your <em>Friend</em></span>
       </a>
-      <p>A family battery and offline monitor for Android, with a remote ring for the phones you cannot find.</p>
+      <p>Ring groups for family and friends. A full-volume ring through silent mode and DND, with battery and presence only when you choose to share.</p>
     </div>
     <nav class="footer-cols" aria-label="Footer">
       <div>

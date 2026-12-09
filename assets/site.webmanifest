@@ -1,7 +1,7 @@
 {
   "name": "Wake Up Your Friend",
   "short_name": "Wake Up",
-  "description": "Family battery and offline monitor for Android, with a remote ring.",
+  "description": "Ring through silent mode and Do Not Disturb. For the school phone that stayed on silent.",
   "icons": [
     { "src": "favicon-32.png", "sizes": "32x32", "type": "image/png" },
     { "src": "favicon-192.png", "sizes": "192x192", "type": "image/png" },
