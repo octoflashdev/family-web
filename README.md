@@ -1,0 +1,76 @@
+# Wake Up Your Friend, website
+
+Static landing page for **Wake Up Your Friend**, the family battery and offline
+monitor for Android (app source at `../family_project`, not open source). No build
+step, plain HTML/CSS/JS, deployed to GitHub Pages.
+
+- Live site: **https://wakeup-your-friend.club/**
+- Google Play: https://play.google.com/store/apps/details?id=com.diondev.battmonhub
+- Support: octoflash.sup@gmail.com (revealed on-site behind a click to deter scrapers)
+
+## Local preview
+
+```sh
+python3 -m http.server 8000
+# open http://localhost:8000
+```
+
+## Structure
+
+- `index.html`, hero, how it works, features, roles, use cases, pricing, privacy, FAQ, footer
+- `privacy.html`, site privacy note plus a summary of the app's data practices, linking the authoritative Google Sites policy
+- `404.html`, not-found page (absolute paths, works from any URL depth)
+- `css/style.css`, dark sunrise design tokens and layout
+- `js/main.js`, scroll reveal and the support email reveal
+- `assets/`, icon, favicons, web manifest, OG image
+- `CNAME`, `wakeup-your-friend.club`
+- `robots.txt`, `sitemap.xml`
+
+## Deploy (GitHub Pages)
+
+- Repository: `github.com/octoflashdev/family-web`
+- Pages is configured with **Source: Deploy from a branch**, branch `main`, folder `/ (root)`.
+  Every push to `main` republishes the site; there is no build step and no Actions workflow to maintain.
+- To switch to a GitHub Actions deployment later (like `kenosis-web`), the account token needs the
+  `workflow` scope (`gh auth refresh -s workflow`), then a Pages workflow can be added under
+  `.github/workflows/`.
+
+## Custom domain (Porkbun DNS)
+
+The domain is registered at Porkbun. Add these DNS records, then click
+**Save** and wait for propagation (usually minutes, up to an hour):
+
+| Type | Host | Answer |
+|---|---|---|
+| A | `@` (or blank) | `185.199.108.153` |
+| A | `@` (or blank) | `185.199.109.153` |
+| A | `@` (or blank) | `185.199.110.153` |
+| A | `@` (or blank) | `185.199.111.153` |
+| CNAME | `www` | `octoflashdev.github.io` |
+
+Optional IPv6, four AAAA records for `@`:
+
+```
+2606:50c0:8000::153
+2606:50c0:8001::153
+2606:50c0:8002::153
+2606:50c0:8003::153
+```
+
+Then in GitHub: **Settings, Pages, Custom domain** = `wakeup-your-friend.club`,
+Save, and enable **Enforce HTTPS** once the certificate is issued. The `CNAME`
+file in the repo pins the apex domain; GitHub redirects `www` to the apex.
+
+Check propagation with:
+
+```sh
+dig +short wakeup-your-friend.club A
+dig +short www.wakeup-your-friend.club CNAME
+```
+
+## Copy rules
+
+- No em dashes anywhere in site copy or code comments.
+- Prices come from `../family_project/docs/billing.md`; update them here when billing changes.
+- The app is named "Remote Device Monitor" on Google Play. This site presents it as
+  "Wake Up Your Friend" per the domain brand, while the store link keeps the real app id.
