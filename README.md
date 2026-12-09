@@ -4,7 +4,7 @@ Static landing page for **Wake Up Your Friend**, the family battery and offline
 monitor for Android (app source at `../family_project`, not open source). No build
 step, plain HTML/CSS/JS, deployed to GitHub Pages.
 
-- Live site: **https://wakeup-your-friend.club/**
+- Live site: **https://www.wakeup-your-friend.club/**
 - Google Play: https://play.google.com/store/apps/details?id=com.diondev.battmonhub
 - Support: octoflash.sup@gmail.com (revealed on-site behind a click to deter scrapers)
 
@@ -23,7 +23,7 @@ python3 -m http.server 8000
 - `css/style.css`, dark sunrise design tokens and layout
 - `js/main.js`, scroll reveal and the support email reveal
 - `assets/`, icon, favicons, web manifest, OG image
-- `CNAME`, `wakeup-your-friend.club`
+- `CNAME`, `www.wakeup-your-friend.club`
 - `robots.txt`, `sitemap.xml`
 
 ## Deploy (GitHub Pages)
@@ -59,9 +59,10 @@ Optional IPv6, four AAAA records for `@`:
 2606:50c0:8003::153
 ```
 
-Then in GitHub: **Settings, Pages, Custom domain** = `wakeup-your-friend.club`,
+Then in GitHub: **Settings, Pages, Custom domain** = `www.wakeup-your-friend.club`,
 Save, and enable **Enforce HTTPS** once the certificate is issued. The `CNAME`
-file in the repo pins the apex domain; GitHub redirects `www` to the apex.
+file pins the `www` host (same pattern as `kenosis-web`); GitHub redirects the
+apex domain to `www`.
 
 Check propagation with:
 
