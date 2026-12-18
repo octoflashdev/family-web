@@ -314,6 +314,29 @@ a:hover { text-decoration: underline; }
 }
 .step p { color: var(--text-dim); font-size: .93rem; margin-top: .45rem; }
 
+/* Why people use it callout */
+.moment {
+  max-width: 760px; margin: 2.2rem auto 0; padding: 1.6rem 1.8rem;
+  background: linear-gradient(180deg, rgba(255, 176, 77, .08), transparent 70%), var(--card);
+  border: 1px solid rgba(255, 176, 77, .30); border-radius: var(--radius);
+  text-align: center;
+}
+.moment .section-kicker { margin-bottom: .5rem; }
+.moment h3 { font-size: 1.25rem; margin-bottom: .5rem; }
+.moment p:last-child { color: var(--text-dim); font-size: .95rem; }
+
+/* Ring status legend */
+.status-grid {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: .9rem;
+  margin-top: 1.6rem;
+}
+.status-item {
+  display: flex; flex-direction: column; align-items: flex-start; gap: .55rem;
+  background: var(--card); border: 1px solid var(--card-border);
+  border-radius: var(--radius); padding: 1rem 1.1rem;
+}
+.status-item p { color: var(--text-dim); font-size: .88rem; }
+
 /* Feature cards */
 .feature-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.2rem; }
 .feature-grid.four { grid-template-columns: repeat(2, 1fr); }
@@ -470,14 +493,14 @@ a:hover { text-decoration: underline; }
   .hero-inner { grid-template-columns: 1fr; }
   .hero-preview { order: -1; margin-bottom: .5rem; }
   .phone-shell { width: min(88vw, 320px); transform: rotate(-1deg); }
-  .feature-grid, .use-grid, .share-grid { grid-template-columns: 1fr 1fr; }
+  .feature-grid, .use-grid, .share-grid, .status-grid { grid-template-columns: 1fr 1fr; }
   .role-grid.three { grid-template-columns: 1fr; }
   .price-grid { grid-template-columns: 1fr; max-width: 460px; margin-left: auto; margin-right: auto; }
   .privacy-split { grid-template-columns: 1fr; gap: 1.6rem; }
   .footer-inner { grid-template-columns: 1fr; }
 }
 @media (max-width: 760px) {
-  .steps, .role-grid, .feature-grid, .use-grid, .share-grid { grid-template-columns: 1fr; }
+  .steps, .role-grid, .feature-grid, .use-grid, .share-grid, .status-grid { grid-template-columns: 1fr; }
   .footer-cols { grid-template-columns: 1fr 1fr; }
   .trust { gap: .5rem 1.1rem; font-size: .78rem; }
 }

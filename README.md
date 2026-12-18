@@ -1,11 +1,12 @@
 # Wake Up Your Friend, website
 
-Static landing page for **Wake Up Your Friend**, the app that rings through
-silent mode and Do Not Disturb (app source at `../family_project`, not open
-source). The core story: kids silence their phone for school and forget to
-switch it back, so a parent cannot reach them; one ring gets through. Ring
-groups, ring status, sharing signals and quiet hours support that story.
-No build step, plain HTML/CSS/JS, deployed to GitHub Pages.
+Static landing page for **Wake Up Your Friend**, the ring-groups app for family
+and friends (app source at `../family_project`, not open source). The whole
+site is organised around ring groups: what one is, how a ring works, roles
+(Sponsor, Admin, Member), invite codes and free guests, quiet hours, sharing
+signals, per-member ring status, and Premium pricing. The forgotten-school-
+silent-switch story is the "why people use it" callout. No build step, plain
+HTML/CSS/JS, deployed to GitHub Pages.
 
 - Live site: **https://www.wakeup-your-friend.club/**
 - Google Play: https://play.google.com/store/apps/details?id=com.diondev.battmonhub
@@ -20,7 +21,7 @@ python3 -m http.server 8000
 
 ## Structure
 
-- `index.html`, hero with the school story and a ring-group preview, the forgotten-switch steps, how it works, four features, pricing, privacy, short FAQ, footer
+- `index.html`, hero, what is a ring group, why people use it, how a ring works with the status legend, roles, ring group features, sharing signals, pricing, privacy, FAQ, footer
 - `privacy.html`, site privacy note plus a summary of the app's data practices, linking the authoritative Google Sites policy
 - `404.html`, not-found page (absolute paths, works from any URL depth)
 - `css/style.css`, dark sunrise design tokens and layout

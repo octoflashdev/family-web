@@ -1,7 +1,7 @@
 {
   "name": "Wake Up Your Friend",
   "short_name": "Wake Up",
-  "description": "Ring through silent mode and Do Not Disturb. For the school phone that stayed on silent.",
+  "description": "Ring groups for family and friends. Ring one person or everyone, straight through silent mode and Do Not Disturb.",
   "icons": [
     { "src": "favicon-32.png", "sizes": "32x32", "type": "image/png" },
     { "src": "favicon-192.png", "sizes": "192x192", "type": "image/png" },
