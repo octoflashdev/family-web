@@ -3,8 +3,8 @@
 Static landing page for **Wake Up Your Friend**, the ring-groups app for family
 and friends (app source at `../family_project`, not open source). The whole
 site is organised around ring groups: what one is, how a ring works, roles
-(Sponsor, Admin, Member), invite codes and free guests, quiet hours, sharing
-signals, per-member ring status, and Premium pricing. The forgotten-school-
+(Sponsor, Admin, Member), invite codes and free guests, the school-week DND
+schedule, sharing signals, per-member ring status, and Premium pricing. The forgotten-school-
 silent-switch story is the "why people use it" callout. No build step, plain
 HTML/CSS/JS, deployed to GitHub Pages.
 
