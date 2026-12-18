@@ -386,6 +386,7 @@ a:hover { text-decoration: underline; }
 
 /* Pricing */
 .price-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.2rem; align-items: stretch; margin-top: 2rem; }
+.price-grid.two { grid-template-columns: repeat(2, 1fr); max-width: 820px; margin-left: auto; margin-right: auto; }
 .price-card {
   position: relative; display: flex; flex-direction: column;
   background: var(--card); border: 1px solid var(--card-border);
@@ -482,7 +483,7 @@ a:hover { text-decoration: underline; }
   .phone-shell { width: min(88vw, 320px); transform: rotate(-1deg); }
   .feature-grid, .use-grid, .share-grid { grid-template-columns: 1fr 1fr; }
   .role-grid.three { grid-template-columns: 1fr; }
-  .price-grid { grid-template-columns: 1fr; max-width: 460px; margin-left: auto; margin-right: auto; }
+  .price-grid, .price-grid.two { grid-template-columns: 1fr; max-width: 460px; margin-left: auto; margin-right: auto; }
   .privacy-split { grid-template-columns: 1fr; gap: 1.6rem; }
   .footer-inner { grid-template-columns: 1fr; }
 }
