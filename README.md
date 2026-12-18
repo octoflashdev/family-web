@@ -22,7 +22,7 @@ python3 -m http.server 8000
 
 ## Structure
 
-- `index.html`, hero, what is a ring group, why people use it, how a ring works with the status legend, roles, ring group features, sharing signals, pricing, privacy, FAQ, footer
+- `index.html`, hero, what is a ring group, why people use it, roles, ring group features, sharing signals, pricing, privacy, FAQ, footer
 - `privacy.html`, site privacy note plus a summary of the app's data practices, linking the authoritative Google Sites policy
 - `404.html`, not-found page (absolute paths, works from any URL depth)
 - `css/style.css`, dark sunrise design tokens and layout
@@ -79,10 +79,14 @@ dig +short www.wakeup-your-friend.club CNAME
 ## Copy rules
 
 - No em dashes anywhere in site copy or code comments.
-- Ring behavior comes from `../family_project/docs/ring_groups.md` and
-  `remote_ring_architecture.md`. Do not invent capabilities: for example, the ring
-  uses the alarm stream, stops after 30 seconds, and the sender can cancel within 60.
-- Prices come from `../family_project/docs/billing.md`; update them here when billing changes.
-- Rings require Premium. Guests join ring groups free and are ring-only.
+- Every claim must be verified against current app code in `../family_project`;
+  see `CLAUDE.md` for the mandatory audit and the claim-to-source map. Docs and
+  old commits are hints only, because the code wins.
+- Rings never get suppressed by DND or the school schedule; the ring uses the
+  alarm stream, stops after 30 seconds, and the sender can cancel within 60.
+- Joining by invite is free. Creating a group of up to 20 people needs Premium
+  from Google Play; do not hardcode prices because they vary by country.
+- Sharing signals (battery, silent/DND, recent activity) are on by default and
+  opt out per group in group settings; family-group kids are locked on.
 - The app is named "Remote Device Monitor" on Google Play. This site presents it as
   "Wake Up Your Friend" per the domain brand, while the store link keeps the real app id.
