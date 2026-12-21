@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="dark">
 <title>Privacy : Wake Up Your Friend</title>
-<meta name="description" content="How Wake Up Your Friend handles data. This website sets no cookies and runs no analytics. The app collects only what is needed for ring groups and, for monitored phones, battery and connection status.">
+<meta name="description" content="How Wake Up Your Friend handles data. This website sets no cookies and runs no analytics. The app collects only what is needed for ring groups and, for monitored phones, battery, connection status, medication reminders and daily step counts.">
 <link rel="canonical" href="https://www.wakeup-your-friend.club/privacy.html">
 <meta name="robots" content="index,follow">
 <link rel="icon" href="assets/favicon.ico" sizes="48x48 32x32 16x16">
@@ -26,6 +26,7 @@
   </a>
   <div class="nav-links">
     <a href="index.html#groups">Ring groups</a>
+    <a href="index.html#care">Meds &amp; steps</a>
     <a href="index.html#features">Features</a>
     <a href="index.html#pricing">Pricing</a>
     <a href="index.html#faq">FAQ</a>
@@ -38,7 +39,7 @@
     <p class="eyebrow">Privacy</p>
     <h1>Privacy at Wake Up Your Friend</h1>
     <p class="lead">Short version: this website has no cookies, no analytics and no third-party requests. Joining a ring group is a visible, consenting choice, guests are ring-only, and monitored members can turn off any of the three signals the circle sees.</p>
-    <p class="footer-note">Last updated: 18 December 2026.</p>
+    <p class="footer-note">Last updated: 21 December 2026.</p>
 
     <h2>This website</h2>
     <p><strong>No cookies, no analytics, no tracking scripts.</strong> The site is plain HTML, CSS and JavaScript served by GitHub Pages. Fonts are the ones already on your device. There are no advertising pixels and no social embeds.</p>
@@ -63,8 +64,11 @@
       <li>Device manufacturer and model, so the monitor can tell devices apart.</li>
       <li>App version, last sync time and a few internal flags needed for the app to work.</li>
       <li>The sharing signals you share per group: battery, silent/DND and recent activity are all on by default, and each can be turned off in the group's settings (locked on for kids in a family group).</li>
+      <li>If medication reminders are used: the medication name, scheduled days and time, chosen reminder sound, whether reminders are enabled, who created the schedule, due timestamps, and per-day confirmations (taken or not taken, when, and whether confirmed from the notification or the app).</li>
+      <li>If daily step goals are used: the daily step goal and per-day step counts, read from Android's step counter with the activity recognition permission. Only daily step totals are stored, not a raw sensor history, and no location is collected.</li>
     </ul>
     <p><strong>Only if you choose Google sign-in:</strong> your Google display name, email and profile photo are used for your in-app profile. They are not copied into the family database or shown to the group.</p>
+    <p>Medication reminders and daily step goals are included on Standard and Premium plans. Invited ring-group guests do not have a monitored device and do not report battery, steps or medication data.</p>
 
     <h2>What the app does not collect</h2>
     <ul>
@@ -76,13 +80,15 @@
 
     <h2>Who can see your data</h2>
     <p>Inside a ring group, other members see the display name you chose, your role, and only the signals you share with that group. Ring events, including who rang and the result, are visible to the group. Sponsors and admins manage membership; a sponsor can remove members or dissolve the group.</p>
+    <p>For monitored phones, the tenant admin sees the medication schedule and today's confirmation status, the step goal, today's step count and a 7-day chart, and receives a missed-dose alert if a dose stays unconfirmed for an hour.</p>
     <p>Battery and device records for monitored phones live in the private family space (tenant) created by the monitor. The monitor who invited you is the data controller for those records. Exel d.o.o. operates the technical infrastructure as data processor, and Google LLC operates Firebase, the backend, as a sub-processor. Data is not sold or shared for advertising.</p>
 
     <h2>Retention</h2>
     <ul>
       <li>Ring events, presence and audit records are pruned after 90 days.</li>
       <li>Ring inbox entries are pruned after 15 minutes.</li>
-      <li>Invite codes expire after 7 days.</li>
+      <li>Ring-group invite codes expire after 7 days.</li>
+      <li>Medication schedules and confirmation logs are removed when the medication is deleted, and both medication and step data are removed when the device or account is deleted.</li>
       <li>Leaving a group, removal, dissolution, tenant deletion and account deletion remove the membership and recovery index immediately.</li>
     </ul>
 
@@ -93,12 +99,14 @@
       <li><strong>Leave a ring group:</strong> guests and members can leave at any time.</li>
       <li><strong>Stop sharing:</strong> a watched phone can stop reporting battery at any time from inside the app.</li>
       <li><strong>Delete your data:</strong> the app includes account and data deletion in its settings. See the full policy for the exact steps and timing.</li>
-      <li><strong>Export:</strong> a data export is available for GDPR purposes, including your ring footprint.</li>
+      <li><strong>Pause medication reminders:</strong> turn off "Reminders enabled" on a medication; its row shows Paused. You can delete a medication and its confirmation history at any time.</li>
+      <li><strong>Manage step tracking:</strong> grant or revoke Android's activity recognition permission. Without it, the Daily steps card shows an enable prompt instead of a count. The admin can turn a goal off by setting it to 0.</li>
+      <li><strong>Export:</strong> a data export is available for GDPR purposes, including your ring footprint, medication schedules and confirmation logs, and step goals and daily counts.</li>
       <li><strong>Uninstall:</strong> removing the app stops local collection immediately. Server records are removed through the in-app deletion flow.</li>
     </ul>
 
     <h2>Children</h2>
-    <p>Joining a ring group asks you to confirm you are 13 or older (16 in the EU/EEA). A child's phone may be monitored, or added to a family ring group, only by a parent or guardian who is authorised to do so. Kids in a family group share all three signals, and the watched phone shows a visible notification while it shares.</p>
+    <p>Joining a ring group asks you to confirm you are 13 or older (16 in the EU/EEA). A child's phone may be monitored, or added to a family ring group, only by a parent or guardian who is authorised to do so. Family invites are split into child or device (a parent or guardian consents) and adult (the adult consents and can pause sharing). Kids in a family group share all three signals, and the watched phone shows a visible notification while it shares.</p>
 
     <h2>Contact</h2>
     <p>Questions about privacy? Use the support email on the <a href="index.html#contact">main page</a> (click "Show support email" in the footer).</p>
@@ -118,6 +126,8 @@
       <div>
         <p class="footer-heading">Product</p>
         <a href="index.html#groups">Ring groups</a>
+        <a href="index.html#care">Medications and steps</a>
+        <a href="index.html#start">How you start</a>
         <a href="index.html#features">Features</a>
         <a href="index.html#pricing">Pricing</a>
         <a href="index.html#faq">FAQ</a>

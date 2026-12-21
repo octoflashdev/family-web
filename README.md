@@ -3,9 +3,11 @@
 Static landing page for **Wake Up Your Friend**, the ring-groups app for family
 and friends (app source at `../family_project`, not open source). The whole
 site is organised around ring groups: what one is, how a ring works, roles
-(Sponsor, Admin, Member), invite codes and free guests, the school-week DND
-schedule, sharing signals (all on by default, opt out per group in group
-settings; family kids locked on), per-member ring status, and Premium pricing. The forgotten-school-
+(Sponsor, Admin, Member), 6-character invite codes and free guests, the
+school-week DND schedule, sharing signals (all on by default, opt out per
+group in group settings; family kids locked on), per-member ring status,
+medication reminders and daily step goals (Standard and Premium), the
+three-door onboarding flow, and Standard/Premium/Free pricing. The forgotten-school-
 silent-switch story is the "why people use it" callout. No build step, plain
 HTML/CSS/JS, deployed to GitHub Pages.
 
@@ -22,7 +24,7 @@ python3 -m http.server 8000
 
 ## Structure
 
-- `index.html`, hero, what is a ring group, why people use it, roles, ring group features, sharing signals, pricing, privacy, FAQ, footer
+- `index.html`, hero, what is a ring group, getting started, roles, ring group features, medications and daily steps, sharing signals, pricing, privacy, FAQ, footer
 - `privacy.html`, site privacy note plus a summary of the app's data practices, linking the authoritative Google Sites policy
 - `404.html`, not-found page (absolute paths, works from any URL depth)
 - `css/style.css`, dark sunrise design tokens and layout
@@ -84,8 +86,11 @@ dig +short www.wakeup-your-friend.club CNAME
   old commits are hints only, because the code wins.
 - Rings never get suppressed by DND or the school schedule; the ring uses the
   alarm stream, stops after 30 seconds, and the sender can cancel within 60.
-- Joining by invite is free. Creating a group of up to 20 people needs Premium
-  from Google Play; do not hardcode prices because they vary by country.
+- Joining by invite is free. Ring-group invite codes are 6 characters shown as
+  XXX-XXX. Creating a group of up to 20 people needs Premium from Google Play;
+  do not hardcode prices because they vary by country.
+- Medication reminders and daily step goals are included on Standard and
+  Premium plans; Standard allows 3 monitored devices and Premium 10.
 - Sharing signals (battery, silent/DND, recent activity) are on by default and
   opt out per group in group settings; family-group kids are locked on.
 - The app is named "Remote Device Monitor" on Google Play. This site presents it as
