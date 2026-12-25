@@ -26,7 +26,7 @@
 <link rel="icon" type="image/png" sizes="192x192" href="assets/favicon-192.png">
 <link rel="manifest" href="assets/site.webmanifest">
 <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
-<meta name="theme-color" content="#0c0f16">
+<meta name="theme-color" content="#0d1016">
 <link rel="stylesheet" href="css/style.css">
 <script src="js/main.js" defer></script>
 <script type="application/ld+json">
@@ -41,7 +41,7 @@
   "image": "https://www.wakeup-your-friend.club/assets/icon.png",
   "description": "Ring groups for family and friends, medication reminders and daily step goals. Ring one person or everyone, straight through silent mode and Do Not Disturb.",
   "inLanguage": ["en", "de", "fr"],
-  "softwareVersion": "1.52.0",
+  "softwareVersion": "1.53.1",
   "downloadUrl": "https://play.google.com/store/apps/details?id=com.diondev.battmonhub",
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
   "featureList": [
@@ -66,6 +66,7 @@
   </a>
   <div class="nav-links">
     <a href="#groups">Ring groups</a>
+    <a href="#screens">Screenshots</a>
     <a href="#care">Meds &amp; steps</a>
     <a href="#roles">Roles</a>
     <a href="#pricing">Pricing</a>
@@ -99,51 +100,138 @@
       <div class="phone-shell">
         <div class="phone-notch"></div>
         <div class="app">
-          <div class="app-head">
-            <span class="app-title">Family</span>
-            <span class="live-pill"><span class="live-dot"></span>Ring group</span>
-          </div>
-
-          <div class="ring-event">
-            <span class="alert-bell">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.5 15.5 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.3 0 .7-.2 1l-2.3 2.2Z"/></svg>
+          <div class="mock-status">
+            <span>11:10</span>
+            <span class="mock-status-icons">
+              <svg viewBox="0 0 16 12"><path fill="currentColor" d="M0 12h16L8 0 0 12Z"/></svg>
+              <svg viewBox="0 0 18 12"><path fill="currentColor" d="M9 11.5 6.8 9.2a3.2 3.2 0 0 1 4.4 0L9 11.5Zm-4.4-4.4a6.4 6.4 0 0 1 8.8 0l1.4-1.5a8.4 8.4 0 0 0-11.6 0l1.4 1.5Zm-3-3.1a10.6 10.6 0 0 1 14.8 0l1.4-1.5a12.6 12.6 0 0 0-17.6 0l1.4 1.5Z"/></svg>
+              <svg viewBox="0 0 22 12"><rect x="1" y="1.5" width="17" height="9" rx="2.2" fill="none" stroke="currentColor" stroke-width="1.6"/><rect x="3" y="3.5" width="12" height="5" rx="1" fill="currentColor"/><rect x="19.4" y="4" width="1.6" height="4" rx=".8" fill="currentColor"/></svg>
             </span>
-            <span class="ring-event-text"><strong>Ringing Maya</strong><span>Through silent mode</span></span>
-            <span class="alert-time">now</span>
           </div>
 
-          <div class="device-card is-ringing">
-            <span class="avatar avatar-a">M</span>
-            <span class="device-info">
-              <span class="device-name">Maya</span>
-              <span class="device-meta"><svg class="meta-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4Z" fill="currentColor"/><path d="m16.5 9.5 5 5m0-5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>Silent &middot; after class</span>
+          <div class="app-bar">
+            <span class="mock-icon-btn">
+              <svg viewBox="0 0 24 24"><path fill="currentColor" d="M19 11H7.83l4.88-4.88L11.3 4.7 4 12l7.3 7.3 1.41-1.42L7.83 13H19v-2Z"/></svg>
             </span>
-            <span class="status-pill ringing">Ringing</span>
-          </div>
-
-          <div class="device-card">
-            <span class="avatar avatar-b">D</span>
-            <span class="device-info">
-              <span class="device-name">Dad</span>
-              <span class="device-meta">In class &middot; phone on silent</span>
+            <span class="app-bar-title">Weekend Trip</span>
+            <span class="mock-icon-btn">
+              <svg viewBox="0 0 24 24"><circle cx="12" cy="5" r="2" fill="currentColor"/><circle cx="12" cy="12" r="2" fill="currentColor"/><circle cx="12" cy="19" r="2" fill="currentColor"/></svg>
             </span>
-            <span class="status-pill">Waiting</span>
           </div>
 
-          <div class="device-card">
-            <span class="avatar avatar-c">L</span>
-            <span class="device-info">
-              <span class="device-name">Lily</span>
-              <span class="device-meta">Closed the ring</span>
+          <div class="mock-ring-banner">
+            <span class="campaign">
+              <svg viewBox="0 0 24 24"><path fill="currentColor" d="M18 11v2h4v-2h-4Zm-2-6.2-1.4 1.4 2.8 2.8 1.4-1.4-2.8-2.8ZM3 9v6h4l5 5V4L7 9H3Zm13 .5v5c1.2-.6 2-1.8 2-3.5s-.8-2.9-2-3.5Z"/></svg>
             </span>
-            <span class="status-pill closed">Closed</span>
+            <span class="mock-ring-copy">
+              <strong>Ring request sent</strong>
+              <span>You can stop it for one minute.</span>
+            </span>
+            <span class="mock-stop-btn">
+              <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><rect x="9" y="9" width="6" height="6" rx="1.2" fill="currentColor"/></svg>
+              Stop ringing
+            </span>
           </div>
 
-          <div class="ring-btn">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.5 15.5 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.3 0 .7-.2 1l-2.3 2.2Z"/></svg>
-            Ring everyone
+          <div class="mock-card">
+            <div class="mock-card-head"><h3>Members</h3></div>
+            <div class="mock-member-list">
+              <div class="mock-member">
+                <span class="ring-wrap" style="--pct:68; --ring:#39a458; --heart:#2f9e4f">
+                  <span class="ring-progress"></span>
+                  <svg class="ring-heart" viewBox="0 0 24 24"><path fill="currentColor" d="M12 21s-7.5-4.6-9.7-9.2C.8 8.2 2.6 4.5 6.1 4.5c2 0 3.5 1.1 4.4 2.6.9-1.5 2.4-2.6 4.4-2.6 3.5 0 5.3 3.7 3.8 7.3C19.5 16.4 12 21 12 21Z"/></svg>
+                  <span class="ring-num">68</span>
+                </span>
+                <span class="mock-member-info">
+                  <span class="mock-member-top">
+                    <span class="mock-member-badges">
+                      <svg viewBox="0 0 24 24"><path fill="currentColor" d="M13.5 5.5a1.75 1.75 0 1 0 0-3.5 1.75 1.75 0 0 0 0 3.5ZM9.9 19.3l1.9-4.1 2.2 2v5h1.9V16l-2.1-1.9.6-3c1.4 1.6 3.5 2.7 5.8 2.7v-1.9c-2 0-3.7-1-4.6-2.4l-.9-1.5c-.3-.5-.9-.8-1.5-.8-.3 0-.5.1-.8.2L8 8.2V13h1.9v-3.2l1.5-.6-1.6 8.2-3.7-.8-.4 1.8 4.2.7Z"/></svg>
+                    </span>
+                    <span class="mock-member-name">Alex</span>
+                    <span class="mock-role sponsor"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.7"/><path fill="currentColor" d="m12 7 1.55 3.14 3.47.5-2.51 2.45.59 3.46L12 14.92l-3.1 1.63.59-3.46L6.98 10.64l3.47-.5L12 7Z"/></svg></span>
+                  </span>
+                  <span class="mock-synced">synced 2 minutes ago</span>
+                  <span class="mock-moved">moved 6 minutes ago &middot; 6432 steps today</span>
+                </span>
+              </div>
+
+              <div class="mock-member">
+                <span class="ring-wrap" style="--pct:87; --ring:#39a458; --heart:#2f9e4f">
+                  <span class="ring-progress"></span>
+                  <svg class="ring-heart" viewBox="0 0 24 24"><path fill="currentColor" d="M12 21s-7.5-4.6-9.7-9.2C.8 8.2 2.6 4.5 6.1 4.5c2 0 3.5 1.1 4.4 2.6.9-1.5 2.4-2.6 4.4-2.6 3.5 0 5.3 3.7 3.8 7.3C19.5 16.4 12 21 12 21Z"/></svg>
+                  <span class="ring-bolt"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M13.5 2 5 13.5h5.5L9 22l8.5-11.5H12L13.5 2Z"/></svg></span>
+                  <span class="ring-num">87</span>
+                </span>
+                <span class="mock-member-info">
+                  <span class="mock-member-top">
+                    <span class="mock-member-badges">
+                      <svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 3 1 9l11 6 9-4.9V17h2V9L12 3Zm-7 9.2V16l7 3.8 7-3.8v-3.8l-7 3.8-7-3.8Z"/></svg>
+                    </span>
+                    <span class="mock-member-name">Casey</span>
+                    <span class="mock-role"><svg viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 11.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7Zm-6.5 8c.9-3.1 3.4-4.7 6.5-4.7s5.6 1.6 6.5 4.7"/></svg></span>
+                  </span>
+                  <span class="mock-synced">synced 2 minutes ago</span>
+                  <span class="mock-moved">moved 4 minutes ago</span>
+                </span>
+                <span class="mock-ring-btn"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.3 0 .7-.2 1l-2.3 2.2Z"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M15.5 4.8a6.6 6.6 0 0 1 3.7 3.7M14.8 7.8a3.4 3.4 0 0 1 1.9 1.9"/></svg></span>
+              </div>
+
+              <div class="mock-member">
+                <span class="ring-wrap" style="--pct:54; --ring:#39a458; --heart:#2f9e4f">
+                  <span class="ring-progress"></span>
+                  <svg class="ring-heart" viewBox="0 0 24 24"><path fill="currentColor" d="M12 21s-7.5-4.6-9.7-9.2C.8 8.2 2.6 4.5 6.1 4.5c2 0 3.5 1.1 4.4 2.6.9-1.5 2.4-2.6 4.4-2.6 3.5 0 5.3 3.7 3.8 7.3C19.5 16.4 12 21 12 21Z"/></svg>
+                  <span class="ring-num">54</span>
+                </span>
+                <span class="mock-member-info">
+                  <span class="mock-member-top">
+                    <span class="mock-member-badges">
+                      <svg viewBox="0 0 24 24"><path fill="currentColor" d="M16.5 12A4.5 4.5 0 0 0 14 7.97v2.21l2.45 2.45c.03-.2.05-.41.05-.63ZM19 12c0 .94-.2 1.82-.54 2.64l1.51 1.51A8.8 8.8 0 0 0 21 12c0-4.28-2.99-7.86-7-8.77v2.06c2.89.86 5 3.54 5 6.71ZM4.27 3 3 4.27 7.73 9H3v6h4l5 5v-6.73l4.25 4.25c-.67.52-1.42.93-2.25 1.18v2.06a8.99 8.99 0 0 0 3.69-1.81L19.73 21 21 19.73l-9-9L4.27 3ZM12 4 9.91 6.09 12 8.18V4Z"/></svg>
+                    </span>
+                    <span class="mock-member-name">Jordan</span>
+                    <span class="mock-role"><svg viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 11.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7Zm-6.5 8c.9-3.1 3.4-4.7 6.5-4.7s5.6 1.6 6.5 4.7"/></svg></span>
+                  </span>
+                  <span class="mock-synced">synced 4 minutes ago</span>
+                  <span class="mock-moved">moved 21 minutes ago</span>
+                </span>
+                <span class="mock-ring-btn"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.3 0 .7-.2 1l-2.3 2.2Z"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M15.5 4.8a6.6 6.6 0 0 1 3.7 3.7M14.8 7.8a3.4 3.4 0 0 1 1.9 1.9"/></svg></span>
+              </div>
+
+              <div class="mock-member">
+                <span class="ring-wrap" style="--pct:41; --ring:#39a458; --heart:#2f9e4f">
+                  <span class="ring-progress"></span>
+                  <svg class="ring-heart" viewBox="0 0 24 24"><path fill="currentColor" d="M12 21s-7.5-4.6-9.7-9.2C.8 8.2 2.6 4.5 6.1 4.5c2 0 3.5 1.1 4.4 2.6.9-1.5 2.4-2.6 4.4-2.6 3.5 0 5.3 3.7 3.8 7.3C19.5 16.4 12 21 12 21Z"/></svg>
+                  <span class="ring-bolt"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M13.5 2 5 13.5h5.5L9 22l8.5-11.5H12L13.5 2Z"/></svg></span>
+                  <span class="ring-num">41</span>
+                </span>
+                <span class="mock-member-info">
+                  <span class="mock-member-top">
+                    <span class="mock-member-badges">
+                      <svg viewBox="0 0 24 24"><path fill="currentColor" d="M13.5 5.5a1.75 1.75 0 1 0 0-3.5 1.75 1.75 0 0 0 0 3.5ZM9.9 19.3l1.9-4.1 2.2 2v5h1.9V16l-2.1-1.9.6-3c1.4 1.6 3.5 2.7 5.8 2.7v-1.9c-2 0-3.7-1-4.6-2.4l-.9-1.5c-.3-.5-.9-.8-1.5-.8-.3 0-.5.1-.8.2L8 8.2V13h1.9v-3.2l1.5-.6-1.6 8.2-3.7-.8-.4 1.8 4.2.7Z"/></svg>
+                    </span>
+                    <span class="mock-member-name">Mia</span>
+                    <span class="mock-role"><svg viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 11.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7Zm-6.5 8c.9-3.1 3.4-4.7 6.5-4.7s5.6 1.6 6.5 4.7"/></svg></span>
+                  </span>
+                  <span class="mock-synced">synced a minute ago</span>
+                  <span class="mock-moved">moved 14 minutes ago</span>
+                </span>
+                <span class="mock-ring-btn"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.3 0 .7-.2 1l-2.3 2.2Z"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M15.5 4.8a6.6 6.6 0 0 1 3.7 3.7M14.8 7.8a3.4 3.4 0 0 1 1.9 1.9"/></svg></span>
+              </div>
+            </div>
           </div>
-          <p class="invite-line">Invite code <code>SUN-DAY</code></p>
+
+          <div class="mock-invite">
+            <div class="mock-invite-head">
+              <span class="mock-invite-icon">
+                <svg viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 11a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7Zm-6 8c.8-3 3.1-4.6 6-4.6s5.2 1.6 6 4.6M19 8v6m-3-3h6"/></svg>
+              </span>
+              <strong>Invite someone</strong>
+            </div>
+            <p>Anyone with the code can join this group until it expires. The code works for 7 days.</p>
+            <span class="mock-invite-btn">
+              <svg viewBox="0 0 24 24"><path fill="currentColor" d="M11 5h2v6h6v2h-6v6h-2v-6H5v-2h6V5Z"/></svg>
+              Create invite code
+            </span>
+          </div>
         </div>
       </div>
       <div class="preview-glow"></div>
@@ -289,10 +377,125 @@
   </div>
 </section>
 
+<section class="section" id="screens">
+  <p class="section-kicker">Screenshots</p>
+  <h2>Ring groups, up close.</h2>
+  <p class="section-sub">From the group hub to a ring in progress, here is how it looks on the phone.</p>
+  <div class="shots-wrap">
+    <div class="shots" id="shots" tabindex="0" role="region" aria-label="App screenshots">
+      <figure class="shot">
+        <div class="shot-phone">
+          <span class="shot-notch" aria-hidden="true"></span>
+          <img src="assets/screenshots/01-ring-groups-hub.webp" width="720" height="1280" loading="lazy" decoding="async" alt="Ring groups hub listing Book Club, Climbing Crew, Neighbours, Running Club and Weekend Trip">
+        </div>
+        <figcaption>
+          <p class="shot-title">Ring everyone at once</p>
+          <p class="shot-text">Create or join groups for friends, clubs, and trips.</p>
+        </figcaption>
+      </figure>
+      <figure class="shot">
+        <div class="shot-phone">
+          <span class="shot-notch" aria-hidden="true"></span>
+          <img src="assets/screenshots/02-group-overview.webp" width="720" height="1280" loading="lazy" decoding="async" alt="Weekend Trip group showing recent rings and member battery levels">
+        </div>
+        <figcaption>
+          <p class="shot-title">Stay in sync with your group</p>
+          <p class="shot-text">See recent rings and live battery when you open a group.</p>
+        </figcaption>
+      </figure>
+      <figure class="shot">
+        <div class="shot-phone">
+          <span class="shot-notch" aria-hidden="true"></span>
+          <img src="assets/screenshots/03-group-members.webp" width="720" height="1280" loading="lazy" decoding="async" alt="Weekend Trip member cards showing battery level, charging, and status">
+        </div>
+        <figcaption>
+          <p class="shot-title">Battery at a glance</p>
+          <p class="shot-text">Check battery, charging, silent or DND status, and recent movement.</p>
+        </figcaption>
+      </figure>
+      <figure class="shot">
+        <div class="shot-phone">
+          <span class="shot-notch" aria-hidden="true"></span>
+          <img src="assets/screenshots/04-sharing-controls.webp" width="720" height="1280" loading="lazy" decoding="async" alt="Share info with other members panel with five sharing switches">
+        </div>
+        <figcaption>
+          <p class="shot-title">You control what you share</p>
+          <p class="shot-text">Pick what each group sees: battery, silent and DND, activity, steps, last seen.</p>
+        </figcaption>
+      </figure>
+      <figure class="shot">
+        <div class="shot-phone">
+          <span class="shot-notch" aria-hidden="true"></span>
+          <img src="assets/screenshots/05-member-management.webp" width="720" height="1280" loading="lazy" decoding="async" alt="Member actions sheet for Jordan with Rename, Make admin, and Remove from group">
+        </div>
+        <figcaption>
+          <p class="shot-title">Manage your members</p>
+          <p class="shot-text">Rename, promote to admin, or remove members in a few taps.</p>
+        </figcaption>
+      </figure>
+      <figure class="shot">
+        <div class="shot-phone">
+          <span class="shot-notch" aria-hidden="true"></span>
+          <img src="assets/screenshots/06-ring-confirm.webp" width="720" height="1280" loading="lazy" decoding="async" alt="Ring everyone confirmation dialog">
+        </div>
+        <figcaption>
+          <p class="shot-title">Ring the whole group</p>
+          <p class="shot-text">Send an instant ring alert to every member at once.</p>
+        </figcaption>
+      </figure>
+      <figure class="shot">
+        <div class="shot-phone">
+          <span class="shot-notch" aria-hidden="true"></span>
+          <img src="assets/screenshots/07-ring-in-progress.webp" width="720" height="1280" loading="lazy" decoding="async" alt="Active ring screen with Stop ringing button and member delivery indicators">
+        </div>
+        <figcaption>
+          <p class="shot-title">Know it is ringing</p>
+          <p class="shot-text">Follow delivery live and stop a ring while it is active.</p>
+        </figcaption>
+      </figure>
+      <figure class="shot">
+        <div class="shot-phone">
+          <span class="shot-notch" aria-hidden="true"></span>
+          <img src="assets/screenshots/08-delivery-status.webp" width="720" height="1280" loading="lazy" decoding="async" alt="Ring everyone delivery detail for Casey showing each member status">
+        </div>
+        <figcaption>
+          <p class="shot-title">See who got the ring</p>
+          <p class="shot-text">Closed, ringing, or waiting: status for everyone.</p>
+        </figcaption>
+      </figure>
+      <figure class="shot">
+        <div class="shot-phone">
+          <span class="shot-notch" aria-hidden="true"></span>
+          <img src="assets/screenshots/09-invite-code.webp" width="720" height="1280" loading="lazy" decoding="async" alt="Invite someone card with a 7-day invite code">
+        </div>
+        <figcaption>
+          <p class="shot-title">Invite friends with a code</p>
+          <p class="shot-text">Share a 7-day code or send an invite so friends can join.</p>
+        </figcaption>
+      </figure>
+      <figure class="shot">
+        <div class="shot-phone">
+          <span class="shot-notch" aria-hidden="true"></span>
+          <img src="assets/screenshots/10-member-incoming-ring.webp" width="720" height="1280" loading="lazy" decoding="async" alt="Ring groups hub on a member phone with an incoming ring banner from Alex in Weekend Trip">
+        </div>
+        <figcaption>
+          <p class="shot-title">Never miss a ring</p>
+          <p class="shot-text">See who rang and which group it came from.</p>
+        </figcaption>
+      </figure>
+    </div>
+    <div class="shots-nav">
+      <button type="button" id="shots-prev" aria-label="Previous screenshots">&larr;</button>
+      <span class="shots-hint">Drag, swipe, or use the arrows</span>
+      <button type="button" id="shots-next" aria-label="Next screenshots">&rarr;</button>
+    </div>
+  </div>
+</section>
+
 <section class="section" id="care">
   <p class="section-kicker">Medications &amp; daily steps</p>
   <h2>Care for the family, not just the ring.</h2>
-  <p class="section-sub">Medication reminders and daily step goals are included on Standard and Premium plans for monitored phones.</p>
+  <p class="section-sub">Medication reminders are included on Standard and Premium plans for monitored phones. Step tracking is free on every phone and off by default in Settings.</p>
   <div class="care-grid">
     <article class="card feature">
       <span class="feature-icon">
@@ -306,10 +509,10 @@
         <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="13" cy="4.5" r="1.8" fill="currentColor"/><path d="M11 8.5 8 11l1.5 3.5L7 19M11 8.5l3 1.5 1.5 3M11 8.5l-1 5.5 3.5 2.5 1 2.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
       </span>
       <p class="card-title">Daily step goals</p>
-      <p>The admin sets a daily step goal and the phone counts steps in the background. The dashboard shows today's progress against the goal, and the admin sees today's count plus a 7-day chart with weekday labels. Walk nudges fire only during the day, when the pace falls behind, never during DND, and at most every two hours.</p>
+      <p>Turn on step tracking in Settings and the phone counts steps in the background. The admin sets a daily step goal. The dashboard shows today's progress against the goal, and the admin sees today's count plus a 7-day chart with weekday labels. Walk nudges fire only during the day, when the pace falls behind, never during DND, and at most every two hours.</p>
     </article>
   </div>
-  <p class="care-note">Step tracking asks for Android's activity recognition permission from the Daily steps card. Medication reminders and walk nudges pause during the DND schedule.</p>
+  <p class="care-note">When step tracking is turned on, Android asks for activity recognition permission. Medication reminders and walk nudges pause during the DND schedule.</p>
 </section>
 
 <section class="section" id="sharing">
@@ -344,7 +547,7 @@
 <section class="section" id="pricing">
   <p class="section-kicker">Pricing</p>
   <h2>Free if you are invited. Standard or Premium to monitor.</h2>
-  <p class="section-sub">Joining someone's ring group costs nothing. Creating a group of up to 20 people needs Premium. Medication reminders and daily step goals are included on Standard and Premium.</p>
+  <p class="section-sub">Joining someone's ring group costs nothing. Creating a group of up to 20 people needs Premium. Medication reminders are included on Standard and Premium, and step tracking is free on every phone.</p>
   <div class="price-grid">
 
     <article class="price-card featured">
@@ -358,7 +561,7 @@
         <li>Ring groups and remote ring</li>
         <li>Through silent and DND</li>
         <li>Up to 10 monitored devices</li>
-        <li>Medication reminders and daily step goals</li>
+        <li>Medication reminders</li>
         <li>Family group created automatically</li>
         <li>Custom school-week DND schedule</li>
       </ul>
@@ -373,7 +576,7 @@
       <p class="price-note">or yearly. Check Google Play for the price in your country.</p>
       <ul class="price-list">
         <li>Up to 3 monitored devices</li>
-        <li>Medication reminders and daily step goals</li>
+        <li>Medication reminders</li>
         <li>Instant remote check</li>
         <li>Remote low battery and offline alerts</li>
         <li>No ads</li>
@@ -392,7 +595,7 @@
         <li>Ring anyone in the group, and ring back</li>
         <li>Through silent and DND</li>
         <li>No monitored device needed</li>
-        <li>Leave any time</li>
+        <li>Leave a custom group any time</li>
       </ul>
       <a class="btn ghost full" href="https://play.google.com/store/apps/details?id=com.diondev.battmonhub">Join free on Google Play</a>
     </article>
@@ -416,7 +619,7 @@
       <p><a href="privacy.html">Read the privacy page</a>.</p>
     </div>
     <div class="badges reveal">
-      <div class="badge"><strong>Ring-only guests</strong><span>No battery, location, contacts or phone number. Leave any time.</span></div>
+      <div class="badge"><strong>Ring-only guests</strong><span>No battery, location, contacts or phone number.</span></div>
       <div class="badge"><strong>Opt-out sharing</strong><span>Battery, silent/DND and activity are on by default. Turn any of them off in group settings; family kids always share all three.</span></div>
       <div class="badge"><strong>Short retention</strong><span>Ring logs are pruned after 90 days, ring-group invite codes after 7 days.</span></div>
     </div>
@@ -441,7 +644,7 @@
     </details>
     <details>
       <summary>Is it free to join a friend's ring group?</summary>
-      <p>Yes. Guests join with a 6-character code, without a subscription and without adding a monitored device. They can ring and be rung, and they can leave any time.</p>
+      <p>Yes. Guests join with a 6-character code, without a subscription and without adding a monitored device. They can ring and be rung. They can leave a custom group at any time; family groups stay managed by the sponsor.</p>
     </details>
     <details>
       <summary>How do I start a group?</summary>
@@ -449,7 +652,7 @@
     </details>
     <details>
       <summary>Are medication reminders and daily step goals free?</summary>
-      <p>They are included on Standard and Premium plans for monitored phones. Invited ring-group guests stay free and have no monitored device. Ring groups and the custom DND schedule need Premium.</p>
+      <p>Medication reminders are included on Standard and Premium plans for monitored phones. Step tracking is free on every phone and off by default in Settings. Invited ring-group guests stay free and have no monitored device. Ring groups and the custom DND schedule need Premium.</p>
     </details>
     <details>
       <summary>Do medication reminders or walk nudges override DND?</summary>
