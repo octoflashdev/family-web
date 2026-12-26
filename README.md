@@ -12,7 +12,7 @@ silent-switch story is the "why people use it" callout. No build step, plain
 HTML/CSS/JS, deployed to GitHub Pages.
 
 - Live site: **https://www.wakeup-your-friend.club/**
-- Google Play: https://play.google.com/store/apps/details?id=com.diondev.battmonhub
+- Google Play: https://play.google.com/store/apps/details?id=com.diondev.battmonhub&listing=wakeup
 - Support: octoflash.sup@gmail.com (revealed on-site behind a click to deter scrapers)
 
 ## Local preview
