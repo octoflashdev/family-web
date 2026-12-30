@@ -25,6 +25,9 @@ python3 -m http.server 8000
 ## Structure
 
 - `index.html`, hero, what is a ring group, getting started, roles, ring group features, medications and daily steps, sharing signals, pricing, privacy, FAQ, footer
+- `ring-through-silent-mode.html`, guide to the full-volume alarm stream, full-screen lock-screen ring and DND behavior
+- `find-my-phone-by-sound.html`, guide to ringing a misplaced phone by sound, with no location permission or map
+- `family-phone-monitor.html`, guide to family monitoring signals, consent controls and plans
 - `privacy.html`, site privacy note plus a summary of the app's data practices, linking the authoritative Google Sites policy
 - `404.html`, not-found page (absolute paths, works from any URL depth)
 - `css/style.css`, dark sunrise design tokens and layout
@@ -89,9 +92,12 @@ dig +short www.wakeup-your-friend.club CNAME
 - Joining by invite is free. Ring-group invite codes are 6 characters shown as
   XXX-XXX. Creating a group of up to 20 people needs Premium from Google Play;
   do not hardcode prices because they vary by country.
-- Medication reminders and daily step goals are included on Standard and
-  Premium plans; Standard allows 3 monitored devices and Premium 10.
+- Medication reminders are included on Standard and Premium plans; daily step
+  tracking is free on every phone and off by default. Standard allows 3
+  monitored devices and Premium 10.
 - Sharing signals (battery, silent/DND, recent activity) are on by default and
   opt out per group in group settings; family-group kids are locked on.
-- The app is named "Remote Device Monitor" on Google Play. This site presents it as
-  "Wake Up Your Friend" per the domain brand, while the store link keeps the real app id.
+- The Play listing is branded "Wake Up Your Friend: Ring'em" through the
+  `listing=wakeup` custom listing, and the default listing is being updated to
+  the same name. This site presents the app as "Wake Up Your Friend"; the
+  package id stays `com.diondev.battmonhub`.
