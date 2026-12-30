@@ -2,3 +2,5 @@ __pycache__/
 .DS_Store
 .claude/skills/
 .claude/settings.local.json
+scripts/gsc/
+scripts/gsc_data.json
