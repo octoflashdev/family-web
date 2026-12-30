@@ -97,6 +97,12 @@ dig +short www.wakeup-your-friend.club CNAME
   monitored devices and Premium 10.
 - Sharing signals (battery, silent/DND, recent activity) are on by default and
   opt out per group in group settings; family-group kids are locked on.
+- Ring-group guests need no subscription or monitored device, but their phone
+  reports the same per-group presence signals as any member (battery,
+  silent/DND and recent activity on by default and switchable; last-seen and
+  steps opt-in). Never shared: location, phone number, device info, contacts.
+- Only sponsors and group admins mint multi-use invite codes; parents and kids
+  can make single-use codes; plain guests cannot invite.
 - The Play listing is branded "Wake Up Your Friend: Ring'em" through the
   `listing=wakeup` custom listing, and the default listing is being updated to
   the same name. This site presents the app as "Wake Up Your Friend"; the
